@@ -1,0 +1,84 @@
+*{box-sizing:border-box}
+:root{--ink:#203b33;--green:#237455;--line:#e7ebe5;--muted:#64756e}
+body{margin:0;background:#f7f8f4;color:var(--ink);font:16px "Segoe UI",Arial,sans-serif}
+.wrap{width:min(1060px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap,.brand,.title,nav,button,i,footer,.actions,.stats,.name{display:flex;align-items:center}
+header .wrap,.title{justify-content:space-between}
+header .wrap{height:80px}
+.brand{font-weight:700;font-size:24px;letter-spacing:-.9px;color:#16593f;gap:7px}
+.brand span{font-weight:400;color:#578070}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;justify-content:center;gap:9px;border:0;background:none;padding:0;border-radius:10px;min-height:40px;transition:background .16s}
+button:hover{background:#eff5ee}
+button:focus-visible,input:focus-visible{outline:3px solid #d88635;outline-offset:2px}
+i svg{width:21px;height:21px}
+#guide{font-size:15px;color:#52685f;padding:0 10px}
+.title{margin:35px 0 24px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,3.3vw,40px);letter-spacing:-1.5px;font-weight:650}
+nav{padding:3px;background:white;border:1px solid #dfe5dd;border-radius:14px}
+nav button{width:42px}
+#range{width:222px;font-weight:600;font-size:16px;white-space:nowrap}
+.hero{border-radius:24px;padding:30px 36px;background:#e4f0df url(scene.svg) right center / auto 100% no-repeat;overflow:hidden;color:#194f3e}
+.hero h2{font-size:19px;font-weight:600}
+.stats{gap:18px;margin:6px 0 15px;align-items:baseline}
+strong{font-size:56px;line-height:1.15;letter-spacing:-2px;font-weight:650}
+#count{font-size:16px;color:#395f50}
+.track{width:36%;background:#fffB;height:10px;border-radius:10px;overflow:hidden}
+#fill{height:100%;background:#29825d;border-radius:10px;transition:width .25s}
+.card{margin-top:24px;border:1px solid var(--line);background:white;border-radius:22px;box-shadow:0 5px 20px #293d2e06;overflow:hidden}
+.row{display:grid;grid-template-columns:minmax(210px,1fr) repeat(7,8.6%) 54px;align-items:stretch;border-bottom:1px solid var(--line);padding:0 16px 0 30px}
+.row>div{display:flex;align-items:center;justify-content:center;min-height:80px}
+.row .name{justify-content:flex-start;font-size:17px;font-weight:600;gap:14px;overflow-wrap:anywhere;padding:10px 8px 10px 0}
+.name i{justify-content:center;flex:none;width:44px;height:44px;border-radius:14px}
+.name i svg{width:25px;height:25px}
+.water{color:#3886bd;background:#e5f3ff}
+.steps{color:#bd722f;background:#fff0db}
+.stretch{color:#8864ad;background:#f2eafa}
+.leaf{color:#39866a;background:#e2f3e9}
+.row.head>div{min-height:76px;font-size:14px;color:var(--muted)}
+.day{flex-direction:column;gap:2px}
+.day b{font-size:18px;color:var(--ink);font-weight:600}
+.today{background:#f0f8f1}
+.head .today b{background:var(--green);color:white;border-radius:50%;line-height:30px;width:30px;text-align:center}
+.tick{width:44px;height:44px}
+.tick i{border:2px solid #d7e0da;border-radius:10px;width:32px;height:32px;justify-content:center;color:transparent}
+.tick:hover i{border-color:#6ca78b}
+.tick[aria-pressed=true] i{color:white;border-color:var(--green);background:var(--green)}
+.remove{width:40px;color:#86968e}
+.remove:hover,.danger{color:#ac493d;background:#fff1ec}
+#add{color:var(--green);font-weight:600;margin:13px 20px;padding:0 10px}
+footer{justify-content:center;gap:7px;color:var(--muted);font-size:14px;margin:23px 0 32px}
+footer svg{width:17px;height:17px}
+dialog{border:0;color:inherit;padding:28px;border-radius:20px;width:min(420px,94%)}
+dialog::backdrop{background:#132c2366}
+p{white-space:pre-line;line-height:1.5;margin:16px 0;overflow-wrap:anywhere}
+input{width:100%;border:1px solid #acbfb6;border-radius:10px;padding:12px}
+.actions{margin-top:24px;justify-content:end;gap:10px}
+.actions button{padding:0 16px}
+#ok{color:white;background:var(--green)}
+#ok.danger{background:#a23f36}
+.empty{text-align:center;color:var(--muted)}
+@media(max-width:970px){
+.hero{background-image:linear-gradient(90deg,#e4f0df 28%,transparent 67%),url(scene.svg);background-size:100% 100%,auto 100%}
+}
+@media(max-width:760px){
+header .wrap{height:64px}.brand{font-size:21px}.brand svg{width:34px}
+#guide span{display:none}.title{margin:22px 0 16px;align-items:flex-start;flex-direction:column;gap:14px}
+nav{width:100%;justify-content:space-between}
+.hero{padding:20px;border-radius:18px;background-size:100% 100%,100% 100%,auto 82%;background-position:right bottom;background-image:linear-gradient(#e4f0df 18%,transparent 40%),linear-gradient(90deg,#e4f0df 24%,transparent 94%),url(scene.svg)}
+.hero h2{font-size:16px}.stats{display:block;margin:4px 0 10px}strong{font-size:40px;display:block}#count{font-size:14px}.track{width:52%;height:7px}
+.card{margin-top:16px;border-radius:16px}
+.row{padding:0 5px;grid-template-columns:repeat(7,1fr);position:relative}
+.row .name{grid-column:1/-1;gap:9px;padding:10px 44px 2px 9px;font-size:16px}
+.row .name i{width:32px;height:32px;border-radius:10px}
+.name i svg{width:20px;height:20px}
+.row>div{min-height:54px}.row.head>div{min-height:63px;font-size:13px}
+.row.head .name{display:none}.day b{font-size:16px}
+.row .del{position:absolute;right:6px;top:3px;min-height:40px}
+.tick{width:100%}.tick i{height:29px;width:29px}
+.today{border-radius:12px}
+#add{margin:10px auto}footer{font-size:12px}
+}
+@media(max-width:355px){#range{font-size:14px}nav button{width:32px}}

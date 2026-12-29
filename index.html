@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мои привычки · Баланс Wellness</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap">
+<div class="brand"><svg width="42" height="42" viewBox="0 0 44 44" fill="currentColor" aria-hidden="true"><path d="M22 32Q7 19 22 2Q37 19 22 32"/><path d="M20 38Q3 37 1 15Q18 18 20 38M24 38Q41 37 43 15Q26 18 24 38" opacity=".72"/></svg>Баланс<span>Wellness</span></div>
+<button id="guide" aria-label="Как пользоваться"><i data-icon="help"></i><span>Как пользоваться</span></button>
+</div></header>
+<main class="wrap">
+<div class="title"><h1>Мои привычки</h1>
+<nav aria-label="Выбор недели"><button id="prev" aria-label="Предыдущая неделя"><i data-icon="left"></i></button><button id="range" title="Перейти к текущей неделе"></button><button id="next" aria-label="Следующая неделя"><i data-icon="right"></i></button></nav></div>
+<section class="hero" aria-label="Прогресс за неделю">
+<h2>Прогресс за неделю</h2>
+<div class="stats" aria-live="polite"><strong id="percent"></strong><span id="count"></span></div>
+<div class="track"><div id="fill"></div></div>
+</section>
+<p id="warning" hidden>Сохранение недоступно. Новые отметки могут исчезнуть после закрытия страницы.</p>
+<section class="card" aria-label="Недельный календарь">
+<div id="grid"></div>
+<button id="add"><i data-icon="plus"></i>Добавить привычку</button>
+</section>
+<footer><i data-icon="save"></i><span id="storage">Данные сохраняются в этом браузере</span></footer>
+</main>
+<dialog id="modal" aria-labelledby="caption">
+<form id="form"><h2 id="caption"></h2><p id="detail"></p>
+<input id="habit" maxlength="42" placeholder="Например, прогулка" aria-label="Название привычки" autocomplete="off">
+<div class="actions"><button type="button" id="cancel">Отмена</button><button id="ok"></button></div></form>
+</dialog>
+<script src="app.js"></script>
+</html>
